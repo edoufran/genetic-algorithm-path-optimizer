@@ -4,6 +4,8 @@ A Python project for optimizing the trajectory of a 2D vehicle navigating throug
 a field of circular obstacles, using a genetic algorithm. Real-time visualization
 allows observing how trajectories evolve generation by generation.
 
+This project was initially developed as part of a class project and was then enhanced with additional features, improvements, and refinements to extend its functionality and overall quality.
+
 ---
 
 ## Overview — What problem are we solving?
